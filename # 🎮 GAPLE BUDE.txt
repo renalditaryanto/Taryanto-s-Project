@@ -1,0 +1,52 @@
+# 🎮 GAPLE BUDE
+Game Domino Gaple Web — Modern • Stylish • Responsive
+
+**GAPLE BUDE** adalah game **domino gaple berbasis web** dengan tampilan modern ala game kartu kasino.  
+Game ini dirancang **seratus persen menggunakan HTML, CSS, dan JavaScript murni** (tanpa framework) sehingga:
+
+- Mudah dijalankan
+- Ringan dan cepat
+- Bisa dimainkan **offline**
+- Tidak perlu instalasi aplikasi
+
+Game ini mendukung **4 pemain di satu perangkat**, dengan kombinasi manusia & bot.
+
+---
+
+## ✨ Fitur Utama
+
+### 🎨 **Tampilan Modern**
+- Desain UI premium terinspirasi dari game kasino (ungu–emas–meja hijau).
+- Avatar pemain, chip balance, top bar, dan panel pemain.
+- Tombol berkilau dengan gradien modern.
+
+### 🤖 **Bot Dengan Tingkat Kesulitan**
+- **Easy:** gerakan acak, untuk latihan santai.  
+- **Medium:** bot memilih kartu terbesar (strategi dasar).  
+- **Hard:** tingkat lanjut (siap dikembangkan lebih pintar).
+
+### 🃏 **Permainan Gaple Klasik**
+- 28 kartu domino (0–0 s/d 6–6).
+- 4 pemain, masing-masing menerima 7 kartu.
+- Pemain hanya bisa memainkan kartu yang cocok dengan ujung meja.
+- Sistem giliran searah jarum jam.
+
+### 👤 **Dukungan Jumlah Pemain Manusia**
+Konfigurasi pemain manusia:
+- 1 manusia + 3 bot  
+- 2 manusia + 2 bot  
+- 3 manusia + 1 bot  
+- 4 manusia (main manual dengan perangkat yang sama)
+
+### 🎯 **Fitur Tambahan**
+- Animasi sederhana (delay bot).
+- Sistem chip (saldo bertambah setiap menang).
+- Modal “Hasil Permainan”.
+- Tampilan hand-cards responsif.
+- Desain full satu file (HTML-only) ❗
+
+---
+
+## 📁 **Struktur File**
+
+Template ini hanya memerlukan **1 file saja**:
